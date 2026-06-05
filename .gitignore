@@ -1,0 +1,23 @@
+node_modules/
+frontend/node_modules/
+.env
+.env.local
+frontend/.env.local
+cache/
+artifacts/
+frontend/.next/
+dist/
+coverage/
+.specstory/
+
+# Planning / prompts (not for public repo)
+context/
+ideation/
+blueprints/
+.cursor/
+
+# Runtime agent output
+agent_status.json
+sentiment_state.json
+vol_state.json
+deployments/*.json
