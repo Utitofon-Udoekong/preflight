@@ -1,0 +1,28 @@
+{
+  "transfers": [
+    {
+      "recipient": "0xfbbd9a17c24198835befe5011446dbf750b8c0ba",
+      "amountUsd": 3200,
+      "executedAt": "2026-06-01T10:00:00.000Z",
+      "safeTxHash": "0x1111111111111111111111111111111111111111111111111111111111111111"
+    },
+    {
+      "recipient": "0xfbbd9a17c24198835befe5011446dbf750b8c0ba",
+      "amountUsd": 4100,
+      "executedAt": "2026-06-03T14:00:00.000Z",
+      "safeTxHash": "0x2222222222222222222222222222222222222222222222222222222222222222"
+    },
+    {
+      "recipient": "0xfbbd9a17c24198835befe5011446dbf750b8c0ba",
+      "amountUsd": 2800,
+      "executedAt": "2026-06-04T09:00:00.000Z",
+      "safeTxHash": "0x3333333333333333333333333333333333333333333333333333333333333333"
+    },
+    {
+      "recipient": "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0001",
+      "amountUsd": 12000,
+      "executedAt": "2026-05-15T11:00:00.000Z",
+      "safeTxHash": "0x4444444444444444444444444444444444444444444444444444444444444444"
+    }
+  ]
+}

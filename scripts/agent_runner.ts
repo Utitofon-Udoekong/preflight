@@ -20,7 +20,7 @@ import {
   appendTerminal,
   writeAgentStatus,
   type TerminalLine,
-} from "./lib/status.js";
+} from "./lib/agent-status.js";
 
 dotenv.config();
 

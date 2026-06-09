@@ -1,0 +1,35 @@
+[
+  {
+    "id": "0x353088523c0af0e3f60049e94de57f0d066da897ecac88171340e66efd36677d",
+    "safeAddress": "0xd308e370B5fBcF8935A31A425060b3168d267052",
+    "to": "0xfBBd9a17c24198835bEfE5011446DBF750B8C0bA",
+    "value": "0",
+    "data": "0x",
+    "token": "USDC",
+    "amountUsd": 5000,
+    "recipient": "0xfBBd9a17c24198835bEfE5011446DBF750B8C0bA",
+    "description": "Contributor payroll — 5k USDC to whitelisted contributor"
+  },
+  {
+    "id": "0xdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeef",
+    "safeAddress": "0xd308e370B5fBcF8935A31A425060b3168d267052",
+    "to": "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0001",
+    "value": "0",
+    "data": "0x",
+    "token": "USDC",
+    "amountUsd": 100000,
+    "recipient": "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0001",
+    "description": "Unknown recipient — 100k USDC transfer"
+  },
+  {
+    "id": "0xabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabc",
+    "safeAddress": "0xd308e370B5fBcF8935A31A425060b3168d267052",
+    "to": "0xde3d83d4F5A2649B24FF77B0AB160cdCB1517454",
+    "value": "0",
+    "data": "0xa9059cbb000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000003e8",
+    "token": "USDT",
+    "amountUsd": 5000,
+    "recipient": "0xfBBd9a17c24198835bEfE5011446DBF750B8C0bA",
+    "description": "USDT transfer via whitelisted token contract — within limits"
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "maxSingleTransferUsd": 50000,
+  "monthlySpendCapUsd": 200000,
+  "velocityMaxTransfersPer24h": 3,
+  "velocityMaxUsdPer24h": 15000,
+  "anomalyMultiplier": 5,
+  "allowedRecipients": [
+    "0xfBBd9a17c24198835bEfE5011446DBF750B8C0bA"
+  ],
+  "allowedContracts": [
+    "0xde3d83d4F5A2649B24FF77B0AB160cdCB1517454"
+  ],
+  "rules": [
+    {
+      "id": 1,
+      "name": "MAX_TRANSFER",
+      "description": "Single transfer must not exceed maxSingleTransferUsd"
+    },
+    {
+      "id": 2,
+      "name": "RECIPIENT_WHITELIST",
+      "description": "Recipient must be on allowedRecipients list"
+    },
+    {
+      "id": 3,
+      "name": "CONTRACT_WHITELIST",
+      "description": "Target contract must be on allowedContracts list"
+    },
+    {
+      "id": 4,
+      "name": "NONZERO_VALUE",
+      "description": "Transaction must have non-zero value or calldata"
+    },
+    {
+      "id": 5,
+      "name": "VELOCITY_SPIKE",
+      "description": "Too many transfers or USD volume to same recipient in 24h"
+    },
+    {
+      "id": 6,
+      "name": "MONTHLY_CAP",
+      "description": "Rolling 30d spend plus pending would exceed monthlySpendCapUsd"
+    },
+    {
+      "id": 7,
+      "name": "ANOMALY_AMOUNT",
+      "description": "Transfer amount exceeds anomalyMultiplier x median historical transfer"
+    }
+  ]
+}

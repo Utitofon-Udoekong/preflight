@@ -1,40 +1,52 @@
 {
-  "name": "aegis-agent-core",
+  "name": "preflight",
   "version": "1.0.0",
-  "type": "module",
-  "description": "Aegis: Autonomous mETH-USDY Yield Optimizer & Delta-Neutral Risk Hedger",
+  "description": "Preflight: treasury checklist for DAO Gnosis Safes on Mantle",
   "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
   "scripts": {
-    "compile": "hardhat compile",
     "test": "hardhat test",
-    "deploy:sepolia": "hardhat run scripts/deploy.cjs --network mantleSepolia",
-    "dev:frontend": "npm run dev --prefix frontend",
-    "verify:sepolia": "hardhat verify --network mantleSepolia",
-    "runner": "node --import tsx scripts/agent_runner.ts",
-    "runner:once": "node --import tsx scripts/agent_runner.ts -- --once"
+    "compile": "hardhat compile",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network mantleSepolia",
+    "deploy:ignition:sepolia": "hardhat ignition deploy ignition/modules/PreflightCore.ts --network mantleSepolia --parameters ignition/parameters/mantleSepolia.json",
+    "runner": "node --import tsx scripts/preflight_runner.ts",
+    "runner:once": "node --import tsx scripts/preflight_runner.ts -- --once",
+    "propose:demo": "node --import tsx scripts/propose_demo_txs.ts",
+    "propose:velocity-demo": "node --import tsx scripts/propose_velocity_demo.ts",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.13",
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^3.0.7",
+    "@types/node": "^25.9.1",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.7",
+    "hardhat": "^3.8.0",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
   },
   "dependencies": {
-    "@openzeppelin/contracts": "5.0.2",
-    "dotenv": "16.4.5",
-    "viem": "2.14.2"
-  },
-  "devDependencies": {
-    "@nomicfoundation/hardhat-chai-matchers": "^2.1.2",
-    "@nomicfoundation/hardhat-ethers": "^3.1.3",
-    "@nomicfoundation/hardhat-network-helpers": "^1.1.2",
-    "@nomicfoundation/hardhat-toolbox": "5.0.0",
-    "@nomicfoundation/hardhat-verify": "^2.1.3",
-    "@typechain/ethers-v6": "^0.5.1",
-    "@typechain/hardhat": "^9.1.0",
-    "@types/chai": "^5.2.3",
-    "@types/mocha": "^10.0.10",
-    "@types/node": "20.12.12",
-    "chai": "^6.2.2",
-    "ethers": "^6.16.0",
-    "hardhat": "2.22.3",
-    "ts-node": "^10.9.2",
-    "tsx": "4.11.0",
-    "typechain": "^8.3.2",
-    "typescript": "5.4.5"
+    "@openzeppelin/contracts": "^5.6.1",
+    "@rainbow-me/rainbowkit": "^2.2.11",
+    "@safe-global/api-kit": "^4.2.0",
+    "@safe-global/protocol-kit": "^7.2.0",
+    "@tanstack/react-query": "^5.101.0",
+    "dotenv": "^17.4.2",
+    "next": "16.2.7",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "viem": "^2.52.2",
+    "wagmi": "^2.19.5"
   }
 }
